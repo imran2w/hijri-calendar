@@ -166,15 +166,6 @@ assets/                   CSS and JavaScript (no build step)
 .wordpress-org/           Banner, icon and screenshots for the plugin directory
 ```
 
-## Releasing
-
-Releases go to WordPress.org through GitHub Actions:
-
-- **Publishing a GitHub release** runs [deploy.yml](.github/workflows/deploy.yml), which pushes the plugin and the `.wordpress-org/` assets to WordPress.org SVN. Bump the version in `hijri-calendar.php` (header and `HIJRI_CALENDAR_VERSION`) and the `Stable tag` in `readme.txt` first.
-- **Pushing a change to `readme.txt`** on `main` runs [update-readme.yml](.github/workflows/update-readme.yml), which updates the readme in trunk and in the current stable tag, without a new release.
-
-Both need the `SVN_USERNAME` and `SVN_PASSWORD` repository secrets.
-
 ## Contributing
 
 Bug reports and pull requests are welcome. Please open an [issue](https://github.com/imran2w/hijri-calendar/issues) first for larger changes. Code follows the [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/).
