@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "hijri-calendar/date",
+	"title": "Hijri Date",
+	"category": "widgets",
+	"icon": "calendar",
+	"description": "Today's Hijri (Islamic) date, or the Hijri date of any day.",
+	"keywords": [ "hijri", "islamic", "date", "umm al-qura" ],
+	"textdomain": "hijri-calendar",
+	"attributes": {
+		"format": { "type": "string", "default": "" },
+		"lang": { "type": "string", "default": "" },
+		"adjust": { "type": "string", "default": "" },
+		"date": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": false,
+		"color": { "text": true, "background": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "hijri-calendar-blocks",
+	"style": "hijri-calendar",
+	"viewScript": "hijri-calendar"
+}

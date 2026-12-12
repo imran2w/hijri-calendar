@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "hijri-calendar/calendar",
+	"title": "Hijri Calendar",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "A monthly Hijri calendar with Gregorian dates, today highlighted and month navigation.",
+	"keywords": [ "hijri", "islamic", "calendar", "month", "umm al-qura" ],
+	"textdomain": "hijri-calendar",
+	"attributes": {
+		"view": { "type": "string", "default": "" },
+		"lang": { "type": "string", "default": "" },
+		"nav": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right", "wide" ],
+		"color": { "text": true, "background": true },
+		"typography": { "fontSize": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "hijri-calendar-blocks",
+	"style": "hijri-calendar",
+	"viewScript": "hijri-calendar"
+}
